@@ -1,0 +1,55 @@
+/* Styles for Greek Mythology Page */
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.main-box{
+    border: 2px solid black;
+    width: 50%;
+    margin-top: 9rem;
+    margin-left: 10%;
+    flex: vertical;
+    align-content: center;
+    padding: 2rem;
+}
+.my-box1{
+    border: 2px gold solid;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2rem;
+    margin: 2rem 0;
+    padding: 2rem;
+    background: #f9f9f9;
+    border-radius: 10px;
+}
+}
+.my-box1 img{
+    border-radius: 20px;
+    margin-left: 75%;
+}
+.my-box1 a{
+    text-decoration: solid;
+    color: black;
+    margin-left: 78%;
+}
+.my-box1 h2{
+    margin-top: 0;
+    align-items: center;
+}
+button{
+    background-color: rgb(44, 12, 56);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 12px;
+}
